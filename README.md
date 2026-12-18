@@ -1,3 +1,6 @@
+> ⚠️ **本仓库已停止更新并归档**，后续开发合并到 [zuakeo/voicekey-inknote](https://github.com/zuakeo/voicekey-inknote)。
+> 新仓库包含 VoiceKey + InkNote + 电脑端服务的完整代码与最新更新，请看那边。
+
 # 便签 InkNote（海信 Touch Lite）
 
 > 自写的极简语音便签。**离线按墨智键说话 → 录音存下 → 联网后自动转文字 → 一条便签里既有文字也有录音。**
